@@ -37,11 +37,11 @@
 <summary>東京の天気を見る</summary>
 
 <!-- WEATHER-START -->
-**東京都 の天気** ☁️
+**東京都 の天気** ☀️
 
-- 概況: 曇りがち
-- 気温: 17℃（体感 16℃）
-- 湿度: 49% / 風速: 5.14 m/s
+- 概況: 晴天
+- 気温: 14℃（体感 14℃）
+- 湿度: 77% / 風速: 2.57 m/s
 <!-- WEATHER-END -->
 
 [![Update Weather in README](https://github.com/27pokke/27pokke/actions/workflows/update-weather.yml/badge.svg)](https://github.com/27pokke/27pokke/actions/workflows/update-weather.yml)
